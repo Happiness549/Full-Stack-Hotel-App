@@ -7,9 +7,11 @@ import { HotelCard } from "../components/ui/HotelCard";
 import { fetchHotels } from "../redux/HotelSlice";
 import {Text} from '../components/ui/Text'
 import { Link } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 
 export const Favourites = () => {
   const dispatch = useDispatch<AppDispatch>();
+   const navigate = useNavigate();
 
   const favourites = useSelector((state: RootState) => state.favourites.favourites);
   const hotels = useSelector((state: RootState) => state.hotels.hotels);
@@ -35,6 +37,14 @@ console.log("Loaded hotels:", hotels);
         </div>
       </nav>
     <div >
+      <button
+        type="button"
+        onClick={() => navigate(-1)}
+        className="mb-4 flex h-10 w-10 items-center justify-center rounded-full border border-gray-200 bg-white text-xl text-gray-600 shadow-sm transition hover:bg-[#EAF1EB] hover:text-[#42694D]"
+        aria-label="Go back"
+      >
+        ←
+      </button>
       <h1 className="text-2xl font-bold text-green-800 mt-10 ml-110">
         My Favourites
       </h1>

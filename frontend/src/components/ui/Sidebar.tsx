@@ -4,7 +4,6 @@ import { Link, useNavigate } from 'react-router-dom'
 import { useDispatch } from 'react-redux'
 import type { AppDispatch } from '../../store'
 import { logout } from '../../redux/LoginSlice'
-import { Admin} from '../../pages/AdminDasboard'
 
 export const Sidebar = () => {
   const dispatch = useDispatch<AppDispatch>()

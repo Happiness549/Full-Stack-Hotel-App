@@ -3,9 +3,11 @@ import { useEffect } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import type { AppDispatch, RootState } from "../store";
 import { fetchMyBookings } from "../redux/BookingSlice";
+import { useNavigate } from "react-router-dom";
 
 export const MyBookings = () => {
   const dispatch = useDispatch<AppDispatch>();
+  const navigate = useNavigate();
 
   const { bookings, loading, error } = useSelector((state: RootState) => state.bookings);
 
@@ -36,6 +38,14 @@ export const MyBookings = () => {
       <div className="mx-auto max-w-6xl">
 
         {/* Page heading */}
+        <button
+        type="button"
+        onClick={() => navigate(-1)}
+        className="mb-4 flex h-10 w-10 items-center justify-center rounded-full border border-gray-200 bg-white text-xl text-gray-600 shadow-sm transition hover:bg-[#EAF1EB] hover:text-[#42694D]"
+        aria-label="Go back"
+      >
+        ←
+      </button>
         <div className="mb-10 border-b border-[#E5EBE5] pb-8">
           <p className="mb-3 text-sm font-medium tracking-widest text-[#63816A]">
             YOUR STAYS
