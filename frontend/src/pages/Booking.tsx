@@ -77,7 +77,7 @@ export const Bookings = () => {
             <thead className="bg-[#42694D] text-white">
               <tr>
                 <th className="whitespace-nowrap px-5 py-4 text-sm font-medium">Booking ID</th>
-                <th className="whitespace-nowrap px-5 py-4 text-sm font-medium">User ID</th>
+                <th className="whitespace-nowrap px-5 py-4 text-sm font-medium">Guest</th>
                 <th className="whitespace-nowrap px-5 py-4 text-sm font-medium">Room ID</th>
                 <th className="whitespace-nowrap px-5 py-4 text-sm font-medium">Guests</th>
                 <th className="whitespace-nowrap px-5 py-4 text-sm font-medium">Rooms</th>
@@ -96,9 +96,8 @@ export const Bookings = () => {
                   <td className="px-5 py-4 text-sm font-semibold text-[#42694D]">
                     #{booking.id}
                   </td>
-
-                  <td className="px-5 py-4 text-sm text-gray-600">
-                    {booking.user_id}
+                  <td className="px-5 py-4 text-sm font-medium text-gray-700">
+                    {booking.guest_name} {booking.guest_surname}
                   </td>
 
                   <td className="px-5 py-4 text-sm text-gray-600">
