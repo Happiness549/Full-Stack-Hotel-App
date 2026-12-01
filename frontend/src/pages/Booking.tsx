@@ -96,7 +96,7 @@ export const Bookings = () => {
                   <td className="px-5 py-4 text-sm font-semibold text-[#42694D]">
                     #{booking.id}
                   </td>
-                  <td className="px-5 py-4 text-sm font-medium text-gray-700">
+                 <td className="px-5 py-4 text-sm font-medium text-gray-700">
                     {booking.guest_name} {booking.guest_surname}
                   </td>
 
